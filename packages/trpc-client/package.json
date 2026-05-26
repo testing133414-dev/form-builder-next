@@ -1,0 +1,14 @@
+{
+  "name": "@formcraft/trpc-client",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.ts",
+  "dependencies": {
+    "@trpc/client": "^10.45.1",
+    "@trpc/server": "^10.45.1",
+    "@trpc/react-query": "^10.45.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
